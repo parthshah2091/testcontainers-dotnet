@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "path": "c:/Users/61406/Documents/Salesforce Task/Task/Demo/salesforce-interview"
+    }
+  ],
+  "settings": {
+    "eslint.workingDirectories": [
+      "c:/Users/61406/Documents/Salesforce Task/Task/Demo/salesforce-interview"
+    ],
+    "eslint.validate": [
+      "javascript",
+      "typescript"
+    ],
+    "eslint.options": {
+      "overrideConfigFile": "c:\\Users\\61406\\Documents\\Salesforce Task\\Task\\Demo\\salesforce-interview\\.eslintrc.json"
+    }
+  }
+}
